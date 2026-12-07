@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 2 - Forms, Layout and To-Do</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Flexbox navigation -->
+  <nav class="navbar">
+    <div class="logo">ApexPlanet Task 2</div>
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#todo">To-Do</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <h1>Intermediate Web Development</h1>
+    <p>Forms, validation, responsive layouts and DOM manipulation</p>
+  </header>
+
+  <main>
+
+    <!-- CSS Grid content area -->
+    <section id="features">
+      <h2>What I Built</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Contact Form</h3>
+          <p>A styled form with text, email and message fields.</p>
+        </div>
+        <div class="card">
+          <h3>Validation</h3>
+          <p>JavaScript checks required fields and email format.</p>
+        </div>
+        <div class="card">
+          <h3>Responsive Layout</h3>
+          <p>Flexbox for navigation, Grid for content, media queries for screens.</p>
+        </div>
+        <div class="card">
+          <h3>Dynamic To-Do List</h3>
+          <p>Add and remove tasks using DOM manipulation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact form -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Your name">
+          <span class="error" id="nameError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com">
+          <span class="error" id="emailError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Write your message"></textarea>
+          <span class="error" id="messageError"></span>
+        </div>
+
+        <button type="submit" class="btn">Submit</button>
+        <p id="successMsg" class="success"></p>
+      </form>
+    </section>
+
+    <!-- To-do list -->
+    <section id="todo">
+      <h2>My To-Do List</h2>
+      <div class="todo-input">
+        <input type="text" id="taskInput" placeholder="Add a new task">
+        <button id="addBtn" class="btn" type="button">Add</button>
+      </div>
+      <p id="todoError" class="error"></p>
+      <ul id="taskList"></ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ApexPlanet Internship | Task 2</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
